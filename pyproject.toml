@@ -19,7 +19,7 @@ dependencies = [
     "beanie==2.2.0",
     "cachecontrol==0.15.0",
     "fastapi==0.165.0",
-    "google-auth==2.63.1",
+    "google-auth==2.63.2",
     "hundredandten-automation-engineadapter==0.0.14",
     "hundredandten-automation-naive==0.0.14",
     "hundredandten-engine==0.0.15",
