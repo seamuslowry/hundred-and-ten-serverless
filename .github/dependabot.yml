@@ -5,7 +5,7 @@ updates:
     versioning-strategy: "increase"
     schedule:
       interval: "weekly"
-      day: "sunday"
+      day: "saturday"
       time: "03:00"
       timezone: "America/New_York"
     groups:
@@ -37,3 +37,6 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+      day: "saturday"
+      time: "03:00"
+      timezone: "America/New_York"
