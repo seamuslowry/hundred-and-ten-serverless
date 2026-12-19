@@ -30,9 +30,9 @@ dependencies = [
 
 [dependency-groups]
 lint = [
-    "pylint==4.1.5",
+    "pylint==4.2.0",
     "pyright==1.1.414",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
     "black==26.12.0",
 ]
 test = [
