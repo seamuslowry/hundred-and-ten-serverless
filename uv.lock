@@ -484,7 +484,7 @@ wheels = [
 
 [[package]]
 name = "hundredandten-automation-engineadapter"
-version = "0.0.16"
+version = "0.0.17"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hundredandten-deck" },
@@ -492,19 +492,19 @@ dependencies = [
     { name = "hundredandten-state" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2a/18/fc576b331122b14119b26c5eee0f424a7f3d8fe23c6506e5b8dc859a324f/hundredandten_automation_engineadapter-0.0.16-py3-none-any.whl", hash = "sha256:7ae6a5e8bc6dde4cbd8bae5bb56fd027e13dfadb9fe1609d66707392b478019b", size = 4893, upload-time = "2026-12-06T00:28:16.788Z" },
+    { url = "https://files.pythonhosted.org/packages/53/74/cd9cf798eb518cb73384b5cb436a0b5bb33fd3697b9087879df65e510eda/hundredandten_automation_engineadapter-0.0.17-py3-none-any.whl", hash = "sha256:3c1321e36cef9d2b7249a9d1e89855e86138e891e2adfc11c8ad15c99689e361", size = 4894, upload-time = "2026-12-12T14:57:51.559Z" },
 ]
 
 [[package]]
 name = "hundredandten-automation-naive"
-version = "0.0.16"
+version = "0.0.17"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hundredandten-deck" },
     { name = "hundredandten-state" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/69/a5/5832e5edfa816266f1d8ad930b42e56a65ebc79d17eaa9caa8b28ecc2b99/hundredandten_automation_naive-0.0.16-py3-none-any.whl", hash = "sha256:b9fbc034a1aa0d420113de306e77382bd43433d2d092cb48b29a30cbd2a07a67", size = 4283, upload-time = "2026-12-06T00:28:17.425Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/b3/704f33eca3ba47a3124117e25b952129e050ad75daa8b86c780d6a4a7d47/hundredandten_automation_naive-0.0.17-py3-none-any.whl", hash = "sha256:02ab772883cec0a4a1f258510503b12798626427a1fbe12a46eab87c934a10e4", size = 4284, upload-time = "2026-12-12T14:57:52.325Z" },
 ]
 
 [[package]]
@@ -517,13 +517,13 @@ wheels = [
 
 [[package]]
 name = "hundredandten-engine"
-version = "0.0.17"
+version = "0.0.18"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "hundredandten-deck" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9c/86/18b277720bf0c67d0bfe43aeee2a6a327e1a97e7f4ddf3e5b62939f1c984/hundredandten_engine-0.0.17-py3-none-any.whl", hash = "sha256:bd2368b3d1712e628cd895cf4f279ebb32fd590bb0625953bc6c7231dc2d6724", size = 12021, upload-time = "2026-12-06T00:28:18.751Z" },
+    { url = "https://files.pythonhosted.org/packages/84/1e/c6dc2c38517890917aa366685a0c216c40f8462ecde33e5cf425e751393e/hundredandten_engine-0.0.18-py3-none-any.whl", hash = "sha256:6324582e1c3f0f8dce329284ab35a42bf4cfc8a4e4ec2567b2244012bd3b3ef4", size = 12021, upload-time = "2026-12-12T14:57:54.065Z" },
 ]
 
 [[package]]
@@ -576,9 +576,9 @@ requires-dist = [
     { name = "cachecontrol", specifier = "==0.15.0" },
     { name = "fastapi", specifier = "==0.166.0" },
     { name = "google-auth", specifier = "==2.63.4" },
-    { name = "hundredandten-automation-engineadapter", specifier = "==0.0.16" },
-    { name = "hundredandten-automation-naive", specifier = "==0.0.16" },
-    { name = "hundredandten-engine", specifier = "==0.0.17" },
+    { name = "hundredandten-automation-engineadapter", specifier = "==0.0.17" },
+    { name = "hundredandten-automation-naive", specifier = "==0.0.17" },
+    { name = "hundredandten-engine", specifier = "==0.0.18" },
     { name = "pyjwt", specifier = "==2.15.1" },
     { name = "pymongo", specifier = "==4.20.2" },
     { name = "requests", specifier = "==2.34.2" },
