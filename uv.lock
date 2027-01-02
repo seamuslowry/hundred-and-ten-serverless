@@ -59,19 +59,18 @@ wheels = [
 
 [[package]]
 name = "beanie"
-version = "2.2.1"
+version = "2.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "dnspython" },
-    { name = "lazy-model" },
     { name = "pydantic" },
     { name = "pymongo" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/4f/96/d8be5c9d9a6c866a9a51d4431ec8bfa98e7968543ba47811c2e63f77bdbe/beanie-2.2.1.tar.gz", hash = "sha256:c2a9f658ef07d6314e24acffae9b754240e997fd0dee2676f7de33c01f3b72ad", size = 71517, upload-time = "2026-12-23T13:07:05.647Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6e/b1/4b74775b9ee8f5347547c5579cd82e54399995fce4f959d0c654045d4e8a/beanie-2.4.0.tar.gz", hash = "sha256:70d5efaba0de8f0373312d0f3764a98b54989101cc24207fdc49dc9cb78417f0", size = 76616, upload-time = "2026-12-25T01:15:23.564Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/62/d1/82ce18215a4eef2de532f8c8f8d4ff82f26e39e8977d07feb66cc511ede7/beanie-2.2.1-py3-none-any.whl", hash = "sha256:9d5d7fb7b5a34a530fcd44e0014544f4aa3a145e0831cce6bc85012a79c960fa", size = 94326, upload-time = "2026-12-23T13:07:04.339Z" },
+    { url = "https://files.pythonhosted.org/packages/38/a1/02b99fea780508a98582bacf544624e72de2593b8629f0ca4140328967ea/beanie-2.4.0-py3-none-any.whl", hash = "sha256:832aa39c0b69d4b1b6a10711bc63e65313ace671df7b064f71d4bd5dcac21dcb", size = 102112, upload-time = "2026-12-25T01:15:21.944Z" },
 ]
 
 [[package]]
@@ -417,7 +416,7 @@ wheels = [
 
 [[package]]
 name = "fastapi"
-version = "0.168.4"
+version = "0.170.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -428,9 +427,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/22/6c/d99381b3fdd5762e1bde4242d4a1e104be4c5914f0f1d2acd841febc50ab/fastapi-0.168.4.tar.gz", hash = "sha256:20f79c987662b83fffef28c71b4893335f5019638e05ab99d9da7c836bed107a", size = 569264, upload-time = "2026-12-21T14:34:56.817Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cf/7c/c719560473f2e90e456420b3e971311dcc69e1aad701a8296cceb5fc5542/fastapi-0.170.4.tar.gz", hash = "sha256:76f7a726ad6cfebdf7bee17c546533c9af961db5b24beef91238f221bfdfe5ee", size = 583348, upload-time = "2026-12-29T23:07:20.044Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/39/36/29dcafbb49f78f9aa9b421c2f3594de4490cff8e69edeb464cdf4ce4b2ae/fastapi-0.168.4-py3-none-any.whl", hash = "sha256:93a769d406576581ac037d6f4b6a16f065b6a010f4749175a11a20506cafaf66", size = 165487, upload-time = "2026-12-21T14:34:55.367Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/7b/53e361edeed77887a3b663599aada4aaad51d0243483f444a007e617c728/fastapi-0.170.4-py3-none-any.whl", hash = "sha256:6d5cb79937df7b60aebc79b1907a8f17e7785dbd1f54e5607db0ba10238b6a9f", size = 170749, upload-time = "2026-12-29T23:07:18.38Z" },
 ]
 
 [[package]]
@@ -573,9 +572,9 @@ test = [
 [package.metadata]
 requires-dist = [
     { name = "azure-functions", specifier = "==2.4.0" },
-    { name = "beanie", specifier = "==2.2.1" },
+    { name = "beanie", specifier = "==2.4.0" },
     { name = "cachecontrol", specifier = "==0.15.0" },
-    { name = "fastapi", specifier = "==0.168.4" },
+    { name = "fastapi", specifier = "==0.170.4" },
     { name = "google-auth", specifier = "==2.63.7" },
     { name = "hundredandten-automation-engineadapter", specifier = "==0.0.18" },
     { name = "hundredandten-automation-naive", specifier = "==0.0.18" },
@@ -624,18 +623,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/ef/7c/ec4ab396d31b3b395e2e999c8f46dec78c5e29209fac49d1f4dace04041d/isort-8.0.1.tar.gz", hash = "sha256:171ac4ff559cdc060bcfff550bc8404a486fee0caab245679c2abe7cb253c78d", size = 769592, upload-time = "2026-02-28T10:08:20.685Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/3e/95/c7c34aa53c16353c56d0b802fba48d5f5caa2cdee7958acbcb795c830416/isort-8.0.1-py3-none-any.whl", hash = "sha256:28b89bc70f751b559aeca209e6120393d43fbe2490de0559662be7a9787e3d75", size = 89733, upload-time = "2026-02-28T10:08:19.466Z" },
-]
-
-[[package]]
-name = "lazy-model"
-version = "0.4.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "pydantic" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/72/85/e25dc36dee49cf0726c03a1558b5c311a17095bc9361bcbf47226cb3075a/lazy-model-0.4.0.tar.gz", hash = "sha256:a851d85d0b518b0b9c8e626bbee0feb0494c0e0cb5636550637f032dbbf9c55f", size = 8256, upload-time = "2025-08-07T20:05:34.737Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/5c/54/653ea0d7c578741e9867ccf0cbf47b7eac09ff22e4238f311ac20671a911/lazy_model-0.4.0-py3-none-any.whl", hash = "sha256:95ea59551c1ac557a2c299f75803c56cc973923ef78c67ea4839a238142f7927", size = 13749, upload-time = "2025-08-07T20:05:36.303Z" },
 ]
 
 [[package]]
